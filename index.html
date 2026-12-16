@@ -1,18 +1,381 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Закрывающий тег
+  </title>
+  <link href="./images/favicon.ico" rel="icon" sizes="any"/>
+  <link href="./svg/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="./images/apple-touch-icon.png" rel="apple-touch-icon"/>
+  <link href="./fonts/fonts.css" rel="stylesheet"/>
+  <link href="./styles/variables.css" rel="stylesheet"/>
+  <link href="./styles/globals.css" rel="stylesheet"/>
+  <link href="./styles/style.css" rel="stylesheet"/>
+  <link href="./styles/animations.css" rel="stylesheet"/>
+ </head>
+ <body class="page">
+  <header class="header content-width">
+   <a aria-label="Закрывающий тег" class="header__logo" href="#">
+    &lt;/HTML&gt;
+   </a>
+   <h1 class="header__title">
+    закрывающий тег
+   </h1>
+  </header>
+  <main class="content-width">
+   <section aria-label="Этапы обучения" class="cards">
+    <article class="card">
+     <h2 class="card__title">
+      Фритрек и нулевой спринт: Подготовка к работе
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-0" loading="eager" src="./images/night.jpg"/>
+      <span class="card__label">
+       &lt;/HTML&gt;
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.
+      </p>
+      <p>
+       В начале всё казалось незнакомым. Помогло простое решение — двигаться небольшими шагами и пробовать каждый новый приём на практике.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 1" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      1 спринт: Я — чистый лист
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-1" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       начало
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       На первых этапах мы работали со страхами и сомнениями, которые часто испытывают новички. Один из них — страх перед чистым листом. Это, конечно же, намного сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не справлюсь?
+      </p>
+      <p>
+       Чистый файл уже не пугает так сильно. Начинаю с разметки, а потом постепенно добавляю стили и вижу, как появляется страница.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 2" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      1 спринт: А если не получится?
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-2" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       сомнения
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться успехами и поверить в себя.
+      </p>
+      <p>
+       Ошибки всё ещё случаются, но теперь воспринимаю их как подсказки. Умение найти причину оказалось важнее, чем сделать всё с первой попытки.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 3" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      2 спринт: Погоня за идеалом
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-3" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       идеал
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы сделать идеально, старались просто сделать.
+      </p>
+      <p>
+       Учусь вовремя останавливаться и проверять результат по макету. Маленькие исправления постепенно складываются в аккуратную работу.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 4" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      2 спринт: О тех, кто рядом
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-4" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       вместе
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни против целого мира). Вас окружали одногруппники, команда сопровождения и просто близкие люди, которым можно пожаловаться, если очередной макет просто так не поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не правда ли?
+      </p>
+      <p>
+       Поддержка помогает продолжать. Когда удаётся объяснить проблему словами, решение часто становится понятнее.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 5" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      3 спринт: Обходные стратегии
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-5" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       поиск
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу под другим углом.
+      </p>
+      <p>
+       Если привычный способ не срабатывает, возвращаюсь к условию и разбираю задачу на части. Иногда короткий перерыв помогает увидеть то, что раньше упускала.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 6" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      3 спринт: Когда опускаются руки
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-6" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       опора
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться, и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните, откуда вы её черпали.
+      </p>
+      <p>
+       Помогает выбрать одну небольшую задачу и довести её до конца. После первого результата проще вернуться к остальным.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 7" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+    <article class="card">
+     <h2 class="card__title">
+      «Сейчас я здесь»
+     </h2>
+     <div class="card__media">
+      <img alt="Ночная улица с неоновыми огнями и трамвайными путями" class="card__image filter-7" loading="lazy" src="./images/night.jpg"/>
+      <span class="card__label">
+       продолжение
+      </span>
+     </div>
+     <div class="card__content">
+      <p>
+       Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых, впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать его полностью не получится, но это тот случай, когда важен сам процесс познания. Ведь часто путь — и есть результат.
+      </p>
+      <p>
+       Хочется сохранить это ощущение прогресса. Впереди новые задачи, а за спиной уже есть опыт, на который можно опереться.
+      </p>
+      <div class="card__actions">
+       <button aria-label="Поставить лайк карточке 8" class="card__icon-button" type="button">
+        <svg aria-hidden="true" class="like-icon" height="36" viewbox="0 0 39 36" width="39">
+         <g class="heart">
+          <path class="contour" d="M9 3h9v3h3V3h9v3h3v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H9v-3H6V9h3V6H6V3zm0 6v12h3v3h3v3h3v3h3v-3h3v-3h3v-3h3V9h-3V6h-6v3h-3V6h-6v3z">
+          </path>
+          <path class="main-body" d="M9 9h3V6h6v3h3V6h6v3h3v12h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3H9z">
+          </path>
+          <path class="core" d="M15 12h9v9h-9z">
+          </path>
+         </g>
+         <path class="sparks" d="M3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z">
+         </path>
+        </svg>
+       </button>
+       <button class="button card__like-button" type="button">
+        <span class="button__text">
+         Like
+        </span>
+       </button>
+      </div>
+     </div>
+    </article>
+   </section>
+   <button class="button save-button" onclick="document.getElementById('save-dialog').showModal()" type="button">
+    <svg aria-hidden="true" class="save-icon" height="21" width="21">
+     <use href="./svg/floppy.svg#floppy">
+     </use>
+    </svg>
+    <span class="button__text">
+     Сохранить на память
+    </span>
+   </button>
+  </main>
+  <dialog aria-labelledby="dialog-title" class="save-dialog" id="save-dialog">
+   <div class="save-dialog__content">
+    <svg aria-hidden="true" height="39" width="39">
+     <use href="./svg/floppy.svg#floppy">
+     </use>
+    </svg>
+    <p id="dialog-title">
+     Вставьте дискету, чтобы продолжить
+    </p>
+   </div>
+   <form method="dialog">
+    <button class="button dialog-button">
+     <span class="button__text">
+      ок
+     </span>
+    </button>
+   </form>
+  </dialog>
+  <script src="./scripts/like.js">
+  </script>
+ </body>
 </html>
